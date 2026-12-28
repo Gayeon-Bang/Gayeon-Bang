@@ -21,6 +21,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -35,6 +36,7 @@
 
 | 프로젝트 | 질문 | 방법 | 기간 |
 |---|---|---|---|
+| [태양광 연계 ESS 투자 경제성 분석](https://github.com/Gayeon-Bang/solar-ess-economic-analysis) | 태양광 발전소에 ESS를 설치하면 20년 동안 이익이 나는가? | Excel 현금흐름 모델, 시간별 전력가격 26,304개, 민감도 분석, Python 검산 *(4인 팀)* | 2026.11–12 |
 | 콜드체인 컨테이너 온도 분석 *(SEEKHAN 인턴, 코드 비공개)* | 어떤 팔레트 위치에 어떤 상품을 실어야 하는가? | 로거 25만 행, 적입·하역 자동 탐지, ±1℃ 이탈률 히트맵, ACF | 2026.07–09 |
 | 관세율 크롤링 자동화 *(SEEKHAN 인턴, 코드 비공개)* | 20여 개국 관세율을 계층 구조 그대로 모을 수 있을까? | Selenium, AJAX 레이스 컨디션 대응, 실패 품목 자동 재수집 | 2026.07–08 |
 | [비수도권 정착 요인 분석](https://github.com/Gayeon-Bang/housing-settlement-prediction) | 어떤 주거·가구 특성이 비수도권 거주와 연결되는가? | 주거실태조사 6.1만 가구, LightGBM, SHAP, **지역 식별 변수 누수 검증** | 2025.05–08 |
